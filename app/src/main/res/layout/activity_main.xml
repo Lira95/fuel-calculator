@@ -35,7 +35,7 @@
         android:layout_width="396dp"
         android:layout_height="51dp"
         android:layout_marginTop="32dp"
-        android:text="Seu aplicativo para calcular o preço gasto em combutível na sua viagem"
+        android:text="Seu aplicativo para calcular o preço gasto em combustível na sua viagem"
         android:textAlignment="center"
         android:textColor="@color/white"
         android:textSize="18dp"
